@@ -25,7 +25,7 @@ The exercises focus on defining and invoking methods, using parameters and argum
 
 | Exercise | Description | Status |
 |---|---|---|
-| Exercise 01 | Methods – Defining and invoking methods in Java. | ⏳ In Progress |
+| Exercise 01 | Method Invocation and Execution Flow. | ⏳ In Progress |
 | Exercise 02 | Parameters and Arguments – Passing values to methods. | ⏳ In Progress |
 | Exercise 03 | Multiple Parameters – Using methods with more than one parameter. | ⏳ In Progress |
 | Exercise 04 | Return Values – Creating methods that return calculated values. | ⏳ In Progress |
